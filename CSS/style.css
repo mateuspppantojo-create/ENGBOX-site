@@ -1,0 +1,477 @@
+* {
+    padding: 0px;
+    margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  overflow-x: hidden; /* remove a rolagem horizontal */
+}
+
+/*FORMATAÇÕES DA HOME*/
+
+/*logo*/
+.logo {
+
+    height: 60px;
+}
+
+.img-css img {
+    width: 512px;
+    height: 512px;
+}
+
+.linha_lateral {
+    border-right: white 2px solid;
+}
+
+
+/*barra de navegação*/
+
+.barra-navegacao-css {
+    background:  rgba(65, 144, 201, 1)/*#4190C9*/;
+}
+
+.barra-navegacao-css ul li a{
+    color: white;
+}
+
+.barra-navegacao-css ul li a:hover {
+    color: blue;
+}
+
+/*CARROUSEL*/
+
+.carrousel-img {
+    width: 100%;
+    height: 600px;
+}
+
+/*Area sobre nos*/
+
+.sobre-nos .list {
+     overflow: hidden;
+}
+
+.sobre-nos .list i {
+    margin-left: 8px;
+    margin-right: 8px;
+    color: white;
+}
+
+.sobre-nos .list .start {
+    float: left;
+    color: white;
+}
+
+.sobre-nos .list .end { 
+    margin-right: 5px;
+    float: right;
+    color: white;
+}
+
+.sobre-nos .list ul li {
+    list-style: none;
+}
+
+/*CARTÔES*/
+
+.card-h {
+    height: 500px;
+}
+
+.section-card-background {
+    background: #599dcd;
+}
+
+.section-card {
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+
+/*Formatações dos textos*/
+
+.card-subtitle-espaçamento-interno-bottom {
+    margin-bottom: 5px;
+}
+
+.card-subtitle-text {
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.card-title-text {
+    color: white;
+}
+
+.card-body-style {
+    color: white;
+}
+
+.card-style {
+    background: #4190C9;
+}
+
+/*EQUIPE*/
+
+.foto-equipe-style {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* círculo perfeito */
+    object-fit: cover;  /* garante que a imagem preencha o espaço */
+}
+
+
+.section-equipe {
+    background: #4190C9;
+    /*background: #599dcd;*/
+}
+
+.foto-membro {
+    border-radius: 150px;
+}
+
+.style-card-membro {
+    background: #599dcd;
+}
+
+ .icone-whatsapp {
+    color: #25D366;
+    transition: color 0.3s ease, transform 0.2s ease; /* transição suave */
+  }
+
+  .icone-whatsapp:hover {
+    color: #128C7E; /* tom mais escuro ao passar o mouse */
+    transform: scale(1.1); /* aumenta levemente */
+  }
+
+/* estilo geral dos ícones */
+
+.icone {
+    font-size: 30px; /* tamanho padrão */
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.icon-footer i {
+    margin-right: 10px;
+    color: black;
+}
+
+
+.icon-footer a {
+    color: black;
+}
+
+.icon-footer i {
+    color: black;
+}
+
+.icon-footer a:hover{
+    color: white;
+    text-decoration: none;
+}
+
+.icon-footer .icon {
+    color: white;
+}
+
+.icon-footer i:hover {
+    color: white;
+}
+
+.icon-footer-socialred i {
+    margin-right: 10px;
+}
+
+.icon-footer-socialred i:hover {
+    color: white;
+}
+
+/*Footer espaçamento*/
+
+.espacamento_footer {
+    padding-top: 60px; 
+    padding-bottom: 60px; 
+    padding-left: 20px;
+}
+/* cores padrão */
+.linkedin { 
+    color: white; 
+}   /* azul LinkedIn */
+
+.instagram { 
+    color: white; 
+}  /* rosa Instagram */
+
+.whatsapp { 
+    color: white;
+}   /* verde WhatsApp */
+
+/* efeito hover */
+.icone:hover {
+    transform: scale(1.15); /* aumenta levemente */
+}
+
+.linkedin:hover { 
+    color: #004182; 
+}  /* azul mais escuro */
+
+.instagram:hover { 
+    color: #c13584; 
+} /* tom mais escuro */
+
+.whatsapp:hover { 
+    color: #128c7e; 
+}  /* verde mais escuro */
+
+/*CONFIG DA FOOTER*/
+
+.footer {
+    background: #4190C9;
+    color: white;
+}
+
+.footer a{
+    color: white;
+}
+
+.footer a:hover {
+    color: blue;
+    text-decoration: none;
+}
+
+/*CONFIG DIV LOCAL */
+.responsivo-local {
+    margin-left: 30px;
+    border: solid yellow 2px;
+}
+
+.responsivo-local1{
+    padding: 4px;
+}
+
+.responsivo-local2-1 {
+    margin-left: auto; 
+    margin-right: 25px; 
+    height: 465px;
+}
+
+.maps {
+    width: 196px; 
+    height: 200px;
+}
+
+
+/*FORMATAÇÃO DOS VALORES*/
+
+.list .start2 {
+    float: right;
+    color: white;
+}
+
+/*RESPONSITIVIDADE PARA CELULAR*/
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+    /*
+    .responsivo  {
+        background: red;
+    }
+    */
+    .style-card-foto-menbro {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border: solid white 1px;
+        margin: 0 auto;
+        margin-top: 15px;
+    }
+    .espacamento_footer2 {
+        margin-left: 30px;
+    }
+    .width-responsivo {
+        margin-left: 30px;
+    }
+    .carrousel-img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .responsivo-local {
+        margin: 0px auto;
+        width: 80%;
+    }
+
+    .responsivo-local2-1 {
+        width: 100%;
+        margin: 0px;
+    }
+    .responsivo-local2 {
+        width: 85%;
+        margin: 0px auto;
+        margin-top: 8px;
+    }
+
+    .div-local .local {
+        width: 80%;
+    }
+
+
+
+
+    .maps {
+        width: 345px; 
+        height: 235px;
+    }
+
+    .list .start2 {
+        float: left;
+    }
+}
+
+/* Small devices (landscape phones, 576px and up)Modificate*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+    /*
+    .responsivo  {
+        background: orange;
+    }
+    */
+    .linha_lateral {
+        border: none;
+    }
+    .espacamento_footer2 {
+        margin-left: 30px;
+    }
+    .carrousel-img {
+        width: 100%;
+        height: 300px;
+    }
+    .card-columns {
+        -webkit-column-count: 2;
+        -moz-column-count: 2;
+        column-count: 2;
+        -webkit-column-gap: 1.25rem;
+        -moz-column-gap: 1.25rem;
+        column-gap: 1.25rem;
+        orphans: 1;
+        widows: 1;
+    }
+    .video2_incorporado {
+        margin-top: 14px;
+    }
+    .video3_incorporado {
+        margin-top: 14px;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+     .responsivo-local {
+        margin: 0px auto;
+        width: 80%;
+    }
+
+    .responsivo-local2-1 {
+        width: 100%;
+        margin: 0px;
+    }
+    .responsivo-local2 {
+        width: 85%;
+        margin: 0px auto;
+        margin-top: 8px;
+    }
+
+    .maps {
+        width: 385px; 
+        height: 235px;
+    }
+
+
+    .list .start2 {
+        float: left;
+    }
+
+}
+
+/* Medium devices (tablets, 768px and up)Modificate*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+    /*
+    .responsivo  {
+        background: yellow;
+    }
+    */
+    /*
+    .foto-equipe-style {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%; círculo perfeito 
+        object-fit: cover;  garante que a imagem preencha o espaço 
+    }
+    */
+    .style-card-foto-menbro {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border: solid white 1px;
+        margin: 0 auto;
+        margin-top: 15px;
+    }
+    .foto-equipe-style-responsivo {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border: solid white 1px;
+        margin: 0 auto;
+        margin-top: 15px;
+        border-radius: 50%; /* círculo perfeito */
+        object-fit: cover;  /* garante que a imagem preencha o espaço */
+    }
+    
+
+
+
+    .list .start2 {
+        float: left;
+    }
+}
+
+/* Large devices (desktops, 992px and up)Modificate*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    /*
+    .responsivo  {
+        background: green; 
+    }
+    */    
+
+    .maps {
+        width: 274px; 
+        height: 200px;
+    }
+}
+
+/* Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) {
+    /*
+    .responsivo  {
+        background: blue;
+    }
+    */
+    .foto-equipe-style {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* círculo perfeito */
+    object-fit: cover;  /* garante que a imagem preencha o espaço */
+    }
+    .style-card-foto-menbro {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border: solid white 1px;
+        margin: 0 auto;
+        margin-top: 15px;
+    }
+
+    .maps {
+        width: 338px; 
+        height: 235px;
+    }
+}
